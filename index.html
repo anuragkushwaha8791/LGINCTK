@@ -386,9 +386,9 @@
         <rect x="275" y="248" width="12" height="22" fill="#22c55e" rx="2"/>
         <rect x="305" y="232" width="12" height="38" fill="#3b82f6" rx="2"/>
         <rect x="335" y="240" width="12" height="30" fill="#f59e0b" rx="2"/>
-        <text x="281" y="276" fill="#cbd5e1" font-size="6" text-anchor="middle">INV</text>
-        <text x="311" y="276" fill="#cbd5e1" font-size="6" text-anchor="middle">LG</text>
-        <text x="341" y="276" fill="#cbd5e1" font-size="6" text-anchor="middle">TR</text>
+        <text x="281" y="276" fill="#cbd5e1" font-size="6" text-anchor="middle">GHI</text>
+        <text x="311" y="276" fill="#cbd5e1" font-size="6" text-anchor="middle">ABC</text>
+        <text x="341" y="276" fill="#cbd5e1" font-size="6" text-anchor="middle">DEF</text>
         <!-- Monitor stand -->
         <path d="M300 297 L340 297 L348 312 L292 312 Z" fill="#94a3b8"/>
 
@@ -524,14 +524,14 @@
     }
 
     const demoData = [
-      { id: "MV-LG-100-001", oem: "Livguard", cap: "100Ah", soh: "94%", fault: "BMS Comm Error", city: "Gurugram", status: "Resolved" },
-      { id: "MV-TR-045-014", oem: "Trontek", cap: "45Ah", soh: "88%", fault: "Cell Imbalance", city: "Bangalore", status: "Pending" },
-      { id: "MV-IN-100-027", oem: "Inverted", cap: "100Ah", soh: "91%", fault: "MOSFET Overheat", city: "Delhi", status: "Critical" },
-      { id: "MV-LG-030-039", oem: "Livguard", cap: "30Ah", soh: "96%", fault: "Connector Loose", city: "Noida", status: "Resolved" },
-      { id: "MV-TR-100-052", oem: "Trontek", cap: "100Ah", soh: "85%", fault: "Low Cut-off Fault", city: "Hyderabad", status: "Pending" },
-      { id: "MV-IN-045-063", oem: "Inverted", cap: "45Ah", soh: "93%", fault: "IoT Offline", city: "Pune", status: "Resolved" },
-      { id: "MV-LG-100-078", oem: "Livguard", cap: "100Ah", soh: "89%", fault: "SOC Drift", city: "Gurugram", status: "Pending" },
-      { id: "MV-TR-045-085", oem: "Trontek", cap: "45Ah", soh: "79%", fault: "Thermal Sensor Fail", city: "Jaipur", status: "Critical" }
+      { id: "MV-AB-100-001", oem: "ABC", cap: "100Ah", soh: "94%", fault: "BMS Comm Error", city: "Gurugram", status: "Resolved" },
+      { id: "MV-DE-045-014", oem: "DEF", cap: "45Ah", soh: "88%", fault: "Cell Imbalance", city: "Bangalore", status: "Pending" },
+      { id: "MV-GH-100-027", oem: "GHI", cap: "100Ah", soh: "91%", fault: "MOSFET Overheat", city: "Delhi", status: "Critical" },
+      { id: "MV-AB-030-039", oem: "ABC", cap: "30Ah", soh: "96%", fault: "Connector Loose", city: "Noida", status: "Resolved" },
+      { id: "MV-DE-100-052", oem: "DEF", cap: "100Ah", soh: "85%", fault: "Low Cut-off Fault", city: "Hyderabad", status: "Pending" },
+      { id: "MV-GH-045-063", oem: "GHI", cap: "45Ah", soh: "93%", fault: "IoT Offline", city: "Pune", status: "Resolved" },
+      { id: "MV-AB-100-078", oem: "ABC", cap: "100Ah", soh: "89%", fault: "SOC Drift", city: "Gurugram", status: "Pending" },
+      { id: "MV-DE-045-085", oem: "DEF", cap: "45Ah", soh: "79%", fault: "Thermal Sensor Fail", city: "Jaipur", status: "Critical" }
     ];
 
     function populateTable() {
@@ -565,7 +565,7 @@
       new Chart(document.getElementById("barChart"), {
         type: "bar",
         data: {
-          labels: ["Livguard", "Trontek", "Inverted"],
+          labels: ["ABC", "DEF", "GHI"],
           datasets: [{
             label: "Reported Tickets",
             data: [64, 52, 38],
@@ -635,13 +635,13 @@
           labels: ["Cycle Life", "Thermal Stability", "BMS Accuracy", "Service TAT", "Build Quality"],
           datasets: [
             {
-              label: "Livguard",
+              label: "ABC",
               data: [90, 86, 88, 92, 89],
               borderColor: "#4ade80",
               backgroundColor: "rgba(74, 222, 128, 0.2)"
             },
             {
-              label: "Trontek",
+              label: "DEF",
               data: [82, 80, 78, 84, 85],
               borderColor: "#38bdf8",
               backgroundColor: "rgba(56, 189, 248, 0.2)"
